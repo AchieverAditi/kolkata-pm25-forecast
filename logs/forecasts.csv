@@ -1,0 +1,5 @@
+issue_date,run_at_ist,model_version,station,station_name,status,reason,newest_reading_used,forecast,low,high,same_as_now,mean_last_24h,cams_tomorrow
+2026-12-26,2026-12-26 19:53,v1,12235887,Jadavpur,skipped,latest reading too old or too little history before 10:00,2026-12-25 10:00,,,,,,151.57083333333335
+2026-12-26,2026-12-26 19:53,v1,12235967,Rabindra Sarobar,skipped,latest reading too old or too little history before 10:00,2026-12-25 10:00,,,,,,151.57083333333335
+2026-12-26,2026-12-26 19:53,v1,12235878,Fort William,skipped,latest reading too old or too little history before 10:00,2026-12-25 10:00,,,,,,151.57083333333335
+2026-12-26,2026-12-26 19:53,v1,12235680,Victoria,skipped,latest reading too old or too little history before 10:00,2026-12-25 10:00,,,,,,151.57083333333335

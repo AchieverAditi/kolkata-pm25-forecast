@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+fastapi
+uvicorn
+matplotlib
+python-dotenv
+pytest
+httpx
+requests
+joblib

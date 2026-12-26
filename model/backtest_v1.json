@@ -1,0 +1,13 @@
+{
+  "half_year_model_MAE": 8.148326258172231,
+  "days": 1015,
+  "model_MAE": 7.773123961998865,
+  "same_as_now_MAE": 8.135358925672566,
+  "diff": -0.36223496367370245,
+  "diff_low": -0.8779782373891513,
+  "diff_high": 0.15699285673697375,
+  "range_coverage_pct": 84.43349753694581,
+  "version": "v1",
+  "trained_through": "2025-12-31",
+  "test_period": "2026-01-01 to 2026-12-25"
+}

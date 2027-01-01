@@ -15,3 +15,7 @@ issue_date,run_at_ist,model_version,station,station_name,status,reason,newest_re
 2026-12-31,2026-12-31 04:30,v1,12235967,Rabindra Sarobar,skipped,latest reading too old or too little history before 10:00,2026-12-30 20:00,,,,,,122.50416666666666
 2026-12-31,2026-12-31 04:30,v1,12235878,Fort William,skipped,latest reading too old or too little history before 10:00,2026-12-30 20:00,,,,,,122.50416666666666
 2026-12-31,2026-12-31 04:30,v1,12235680,Victoria,skipped,latest reading too old or too little history before 10:00,2026-12-30 20:00,,,,,,122.50416666666666
+2027-01-01,2027-01-01 23:56,v1,12235887,Jadavpur,skipped,latest reading too old or too little history before 10:00,2026-12-30 20:00,,,,,,133.92499999999998
+2027-01-01,2027-01-01 23:56,v1,12235967,Rabindra Sarobar,skipped,latest reading too old or too little history before 10:00,2026-12-30 20:00,,,,,,133.92499999999998
+2027-01-01,2027-01-01 23:56,v1,12235878,Fort William,skipped,latest reading too old or too little history before 10:00,2026-12-30 20:00,,,,,,133.92499999999998
+2027-01-01,2027-01-01 23:56,v1,12235680,Victoria,skipped,latest reading too old or too little history before 10:00,2026-12-30 20:00,,,,,,133.92499999999998
